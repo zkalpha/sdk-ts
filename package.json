@@ -1,0 +1,64 @@
+{
+  "name": "@zkalpha/sdk",
+  "version": "0.0.0-alpha.0",
+  "description": "Official TypeScript SDK for the zkAlpha protocol — a verifiable trading-signal marketplace on Ethereum",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "keywords": [
+    "zkalpha",
+    "ethereum",
+    "zk",
+    "zero-knowledge",
+    "trading",
+    "signals",
+    "marketplace",
+    "verification",
+    "web3"
+  ],
+  "homepage": "https://zkalpha.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zkalpha/sdk-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zkalpha/sdk-ts/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
